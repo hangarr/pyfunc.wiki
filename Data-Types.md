@@ -19,3 +19,5 @@
 * PVector (persistent list) `pvector([1, 2, 3, 4])` (indexed)
 * PMap (persistent map) `pmap({"a" : 1, "b" : 2, "c" : 3, "d" : 4})`
 * PSet (persistent set) `pset([1, 2, 3, 4])`
+* PBag (persistent bag) `pbag([1, 2, 3, 4])`
+* PRecord (PMap with fixed fields)
