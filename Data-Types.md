@@ -69,7 +69,7 @@ user=> (println that-set)
 ### Python
 Actually Python doesn't have variables it has names, which are equivalent to Clojure references.
 
-But Python has mutable data.  This illustrates the mutability in Python
+But Python has mutable data.  This illustrates the mutability in Python. (Note: extraneous repl lines are deleted and clarifying comments are added outside the repl)
 ```
 # basic type
 >>> this_ref = 2                            # create mutable data and a reference to it
@@ -85,4 +85,6 @@ But Python has mutable data.  This illustrates the mutability in Python
 1
 >>> print(that_ref)
 2
+
+# collection
 ```
