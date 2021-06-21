@@ -87,7 +87,6 @@ But Python has mutable data.  This illustrates the mutability in Python. (Note: 
 2
 
 # collection
-```
 >>> this_set = {1, 2, 3, 4, 5}              # create mutable data and a name for it
 >>> print(this_set)
 {1, 2, 3, 4, 5}
