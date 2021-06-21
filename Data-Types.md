@@ -123,28 +123,14 @@ But Python has mutable data.  This illustrates the mutability in Python. (Note: 
 
 ### Simulating immutability in Python
 ```
->>> import copy
-
 >>> def immutable(obj, method, arg):
-...   objc = copy.deepcopy(obj)
+...   objc = obj.copy()
 ...   method(objc, arg)
 ...   return(objc)
 ... 
 >>> this_set
 {1, 2, 3, 4, 5}
 >>> immutable(this_set, set.remove, 1)
-{2, 3, 4, 5}
->>> this_set
-{1, 2, 3, 4, 5}
-
->>> def immutables(obj, method, arg):
-...   objc = copy.copy(obj)
-...   method(objc, arg)
-...   return(objc)
-... 
->>> this_set
-{1, 2, 3, 4, 5}
->>> immutables(this_set, set.remove, 1)
 {2, 3, 4, 5}
 >>> this_set
 {1, 2, 3, 4, 5}
