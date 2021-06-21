@@ -71,15 +71,16 @@ Actually Python doesn't have variables it has names, which are equivalent to Clo
 
 But Python has mutable data.  This illustrates the mutability in Python
 ```
->>> this_ref = 2
+# basic type
+>>> this_ref = 2                            # create mutable data and a reference to it
 >>> print(this_ref)
 2
 
->>> that_ref = this_ref
+>>> that_ref = this_ref                     # create a copy of the data and a reference to it
 >>> print(that_ref)
 2
 
->>> this_ref = this_ref - 1
+>>> this_ref = this_ref - 1                 # mutate the original data, copy is unchanged
 >>> print(this_ref)
 1
 >>> print(that_ref)
