@@ -27,8 +27,27 @@
 ### Clojure
 All data in clojure is immutable. There are no variables.
 
-This illustrates immutability in Clojure
+This illustrates immutability in Clojure.  (Note: extraneous repl lines are deleted and clarifying comments are added outside the repl)
 ```
+;; basic type
+user=> (def this-ref 2)                     ;; create immutable data and a reference to it
+#'user/this-ref
+user=> (println this-ref)
+2
+
+user=> (def that-ref this-ref)              ;; add a second reference to the immutable data
+#'user/that-ref
+user=> (println that-ref)
+2
+
+user=> (def this-ref (- this-ref 1))        ;; point first reference to new data
+#'user/this-ref
+user=> (println this-ref)
+1
+user=> (println that-ref)
+2
+
+;; collection
 user=> (def this-set #{1 2 3 4 5})          ;; create immutable data and reference to it
 #'user/this-set
 user=> (println this-set)
@@ -39,11 +58,10 @@ user=> (def that-set this-set)              ;; add a reference to the same immut
 user=> (println that-set)
 #{1 4 3 2 5}
 
-user=> (def this-set (disj this-set 1))     ;; make a transformed copy
+user=> (def this-set (disj this-set 1))     ;; point first reference to transformed copy of immutable data
 #'user/this-set
 user=> (println this-set)
 #{4 3 2 5}
 user=> (println that-set)
 #{1 4 3 2 5}
-
 ```
