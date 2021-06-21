@@ -29,17 +29,17 @@ All data in clojure is immutable. There are no variables.
 
 This illustrates immutability in Clojure
 ```
-user=> (def this-set #{1 2 3 4 5})
+user=> (def this-set #{1 2 3 4 5})          ;; create immutable data and reference to it
 #'user/this-set
 user=> (println this-set)
 #{1 4 3 2 5}
 
-user=> (def that-set this-set)
+user=> (def that-set this-set)              ;; add a reference to the same immutable data
 #'user/that-set
 user=> (println that-set)
 #{1 4 3 2 5}
 
-user=> (def this-set (disj this-set 1))
+user=> (def this-set (disj this-set 1))     ;; make a transformed copy
 #'user/this-set
 user=> (println this-set)
 #{4 3 2 5}
