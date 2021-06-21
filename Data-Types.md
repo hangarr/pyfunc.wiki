@@ -100,3 +100,23 @@ But Python has mutable data.  This illustrates the mutability in Python. (Note: 
 {2, 3, 4, 5}
 >>> print(that_set)
 {2, 3, 4, 5}
+```
+
+### Python alternative
+```
+# collection
+>>> this_set = {1, 2, 3, 4, 5}              # create mutable data and a name for it
+>>> print(this_set)
+{1, 2, 3, 4, 5}
+
+>>> that_set = this_set                     # add a second name for the mutable data
+>>> print(that_set)
+{1, 2, 3, 4, 5}
+
+>>> this_set = set(this_set)
+>>> this_set.remove(1)                      # mutate the data copy, each name points to different copy
+>>> print(this_set)                         # NOTE: The remove() function doesn't return anything
+{2, 3, 4, 5}
+>>> print(that_set)
+{1, 2, 3, 4, 5}
+```
