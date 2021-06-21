@@ -65,3 +65,23 @@ user=> (println this-set)
 user=> (println that-set)
 #{1 4 3 2 5}
 ```
+
+### Python
+Actually Python doesn't have variables it has names, which are equivalent to Clojure references.
+
+But Python has mutable data.  This illustrates the mutability in Python
+```
+>>> this_ref = 2
+>>> print(this_ref)
+2
+
+>>> that_ref = this_ref
+>>> print(that_ref)
+2
+
+>>> this_ref = this_ref - 1
+>>> print(this_ref)
+1
+>>> print(that_ref)
+2
+```
